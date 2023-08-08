@@ -84,7 +84,7 @@
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
 `watchlistId`|integer|not null, foreign\_key, indexed
-`stockId'|integer|not null, foreign\_key, indexed
+`stockId`|integer|not null, foreign\_key, indexed
 `createdAt`|datetime|not null
 `updatedAt`|datetime|not null
 
