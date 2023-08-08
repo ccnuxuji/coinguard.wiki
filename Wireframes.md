@@ -12,7 +12,7 @@
 ![sign_up_form_insta](https://user-images.githubusercontent.com/89945390/191124332-006a6a07-cab9-4e70-8d3d-380b03ff46c1.png)
 
 ## Login Page
-![login_form_insta](https://user-images.githubusercontent.com/89945390/191124352-5fe196ac-955d-48b4-9f9c-cffe9b44c80e.png)
+![login_form_insta](https://github.com/ccnuxuji/coinguard/blob/main/images/login.png?raw=true)
 
 ## Home feed
 ![home_feed_page_insta](https://user-images.githubusercontent.com/89945390/191124362-81b21656-c588-40ac-845d-0a9fb7d67166.png)
