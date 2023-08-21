@@ -18,7 +18,7 @@
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
 `userId`|integer|not null, foreign\_key, indexed
-`cashValue` |integer|not null
+`cashValue` |decimal|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * `portfolio` `belongs_to_one` `user`
@@ -29,7 +29,7 @@
 :-----:|:-----:|:-----:
 `id`|integer|not null, primary key
 `stockId`|not null, foreign\_key, indexed
-`ownedShares`|integer|not null
+`ownedShares`|decimal|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * `investment` `has_one` `portfolio`
@@ -50,9 +50,9 @@
 `id`|integer|not null, primary key
 `userId`|integer|not null, foreign\_key, indexed
 `stockId`|integer|not null, foreign\_key, indexed
-`numShares`|integer|not null
+`numShares`|decimal|not null
 `orderType` |string| not null
-`marketPrice`|integer|not null
+`marketPrice`|decimal|not null
 `createdAt`|datetime|not null
 `updatedAt`|datetime|not null
 * `order` `belongs_to` `user`
@@ -64,7 +64,7 @@
 `id`|integer|not null, primary key
 `userId`|integer|not null, foreign\_key, indexed
 `transactionType`|string|not null
-`amount`|integer|not null
+`amount`|decimal|not null
 `createAt`|datetime|not null
 `updatedAt`|datetime|not null
 * `transaction` `belongs_to` `user`
